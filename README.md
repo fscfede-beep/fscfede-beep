@@ -4,7 +4,7 @@
 
 I build operational AI systems and public engineering evidence around authority, execution, readback, recovery and verification.
 
-[Company](https://rumbo.verso.fans) · [RUMBO IA on GitHub](https://github.com/RUMBO-IA) · [YouTube](https://www.youtube.com/@rumboagi) · [X / @RumboAGI](https://x.com/RumboAGI)
+[Company](https://rumbo.verso.fans) · [RUMBO IA on GitHub](https://github.com/RUMBO-IA) · [YouTube](https://www.youtube.com/@rumboagi) · [X / @RumboIAx](https://x.com/RumboIAx)
 
 ---
 
