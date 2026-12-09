@@ -1,0 +1,101 @@
+# yaml-language-server: $schema=https://www.coderabbit.ai/integrations/schema.v3.json
+# RUMBO-IA generic Advanced trial V3 template
+version: 3
+language: en-US
+inheritance: false
+
+reviews:
+  behavior:
+    profile: assertive
+    path_filters:
+      - "!**/node_modules/**"
+      - "!**/dist/**"
+      - "!**/build/**"
+      - "!**/.next/**"
+      - "!**/coverage/**"
+      - "!**/*.min.js"
+      - "!**/package-lock.json"
+      - "!**/pnpm-lock.yaml"
+      - "!**/*.png"
+      - "!**/*.jpg"
+      - "!**/*.webp"
+      - "!**/*.zip"
+    security_risk_instructions: >-
+      High risk: secrets, credentials, auth flows, CI/CD trust, workflow
+      permissions, dependency confusion, and public exposure of private data.
+    merge_risk_instructions: >-
+      High: .github/workflows, secrets handling, security-sensitive code,
+      published APIs. Low: docs-only and test-only changes.
+    code_guidelines:
+      enabled: true
+      filePatterns:
+        - "**/AGENTS.md"
+        - "**/.cursor/rules/**"
+        - "**/CLAUDE.md"
+    auto_approvals:
+      enabled: false
+      allow_author_approval: true
+    status:
+      progress_updates: true
+      fail_on_error: false
+
+  auto_review:
+    enabled: true
+    incremental_review: true
+    pause_after_reviewed_commits: 8
+    drafts: false
+    labels:
+      - "!wip"
+      - "!hold"
+      - "!no-review"
+
+  output:
+    review_info: true
+    review_details: true
+    summary:
+      placement: description
+      placeholder: "@coderabbitai summary"
+      instructions: >-
+        Prefer concrete security, privacy, CI trust, and governance risks.
+    walkthrough:
+      collapse: true
+      review_status: true
+      changed_files_summary: true
+      related_issues: true
+      related_prs: true
+    chat:
+      allow_non_org_members: true
+
+  tools:
+    ast-grep:
+      enabled: true
+      essential_rules: true
+    shellcheck:
+      enabled: true
+    eslint:
+      enabled: true
+    gitleaks:
+      enabled: true
+    trufflehog:
+      enabled: true
+    actionlint:
+      enabled: true
+    zizmor:
+      enabled: true
+    opengrep:
+      enabled: true
+    semgrep:
+      enabled: true
+    dotenvLint:
+      enabled: true
+    osvScanner:
+      enabled: true
+    markdownlint:
+      enabled: true
+    github-checks:
+      enabled: true
+    yamllint:
+      enabled: true
+    ruff:
+      enabled: true
+
