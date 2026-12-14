@@ -1,77 +1,79 @@
 # Sebastián Federico
 
-**Founder, RUMBO IA · AI Systems & Agent Reliability · Applied AI · Automation**
+**International Business & Technology Operator | AI Systems Builder | Founder, RUMBO IA**
 
-I build operational AI systems and public engineering evidence around authority, execution, readback, recovery and verification.
+Argentina · Open to remote collaboration with Latin American and international teams.
 
-[Company](https://rumbo.verso.fans) · [RUMBO IA on GitHub](https://github.com/RUMBO-IA) · [YouTube](https://www.youtube.com/@rumboagi) · [X / @RumboIAx](https://x.com/RumboIAx)
+I connect business operations, customer-facing work and technology. My background spans enterprise/B2B telecommunications, entrepreneurship, commercial and customer operations, independent business services, and cross-border work. My current hands-on focus is applied AI, workflow automation, software-enabled operations and reliable agent systems.
 
----
+I work from the operating problem: understand the process, clarify ownership and constraints, translate requirements into an implementation plan, connect the necessary systems, test failure paths, and make the resulting workflow observable and verifiable.
 
-## Operating model
+## Roles and work I am pursuing
 
-```text
-INTENT → AUTHORITY → PREFLIGHT → EXECUTION → READBACK → FALSIFICATION → CLOSURE
-```
+- AI implementation, workflow automation and AI enablement.
+- SaaS implementation, solutions operations and technical delivery.
+- Business operations, customer operations and commercial operations.
+- Technical customer success, onboarding and implementation partnerships.
 
-```text
-Capability ≠ Authorization ≠ Execution ≠ Verified Outcome
-```
+## What I bring
 
-## What I build
+- Business-to-technical translation: turning customer and operational needs into scoped workflows and implementation requirements.
+- B2B and customer-facing operations: process coordination, commercial workflows, service delivery and follow-up.
+- Systems implementation: CRM and messaging workflows, REST APIs, webhooks, automation, agent tools and integrations.
+- Reliability discipline: testing, access boundaries, human approval, failure handling, readback, evidence and recovery.
+- Cross-functional execution: connecting business priorities with technical work, documentation and acceptance criteria.
 
-- AI agents with explicit authority, execution, readback and verification boundaries.
-- Operational AI systems for real business workflows.
-- Automation interfaces for customer service, lead handling, internal knowledge and process execution.
-- Dashboards and control planes for observable, auditable AI operations.
-- Developer tooling and reliability infrastructure for long-running, consequential agent workflows.
-
-## Public work
+## Selected public work
 
 ### Verifiable Agent Control Plane
-[github.com/fscfede-beep/verifiable-agent-control-plane](https://github.com/fscfede-beep/verifiable-agent-control-plane)
+[Repository](https://github.com/fscfede-beep/verifiable-agent-control-plane) · [Technical portfolio](https://sebastian-ai-workflow-reliability.miniup.app)
 
-A public Python reference implementation for fail-closed agent execution with exact-state binding, deterministic revalidation, effect readback, replay prevention and hash-bound receipts.
+A Python reference implementation for fail-closed agent execution with exact-state binding, deterministic revalidation, effect readback, replay prevention and hash-bound receipts. It is a public reference implementation, not a claim of enterprise production, security certification or third-party audit.
 
 ### RUMBO IA
-[github.com/RUMBO-IA/Rumbo](https://github.com/RUMBO-IA/Rumbo)
+[Company website](https://rumbo.verso.fans) · [GitHub organization](https://github.com/RUMBO-IA)
 
-Public product, brand, agent-reliability and evidence artifacts for RUMBO IA.
-
-### RUMBO Guardian
-[github.com/RUMBO-IA/rumbo-guardian](https://github.com/RUMBO-IA/rumbo-guardian)
-
-Privacy-first security intelligence and defensive assurance with explainable evidence.
+An independent venture focused on Operational AI Systems across Revenue Recovery, Agent Reliability and Guardian. Public demonstrations and controlled validations are kept distinct from production deployments and verified customer outcomes.
 
 ### RUMBO Control Queue
-[github.com/RUMBO-IA/rumbo-control-queue](https://github.com/RUMBO-IA/rumbo-control-queue)
+[Repository](https://github.com/RUMBO-IA/rumbo-control-queue)
 
 Governance and control infrastructure for repository state, evidence, execution boundaries and merge gates.
 
-## Current focus
+## Technical areas
 
-- agent harnesses and long-running execution;
-- sandboxing, isolation and resource bounds;
-- MCP, plugins, connectors and tool routing;
-- async lifecycle and cancellation safety;
-- permission and policy boundaries;
-- deterministic evals and regression testing;
-- canonical-state recovery and effect verification;
-- production-oriented AI automation;
-- public technical communication and open engineering artifacts.
+Python; JavaScript/TypeScript; Git and GitHub; REST APIs and webhooks; CRM and messaging integrations; workflow automation; agentic workflows; MCP and tool integrations; retrieval/RAG; testing and acceptance criteria; human approval and evidence-oriented controls.
 
-## RUMBO IA direction
+These are hands-on project areas. I distinguish implementation work, controlled validation, production deployment and independently verified outcomes.
 
-**Operational AI Systems**
+## Professional background
 
-- Revenue Recovery
-- Agent Reliability
-- Guardian
+- Early-career enterprise/B2B telecommunications and commercial operations in Spain (approx. 2006/07–2009/10; exact contractual title not stated).
+- Previous software-development and process-automation experience at Infoses (approximately two years; exact dates, title and stack are not documented here).
+- Entrepreneurship and business operations across Spain, Europe and Latin America, including customer operations and cross-border technology activity.
+- Independent business advisory and operating engagements in Argentina (selected, documented activity from 2019 to 2025).
+- Recent software, systems, CRM/messaging and workflow-automation projects (approx. 2024–2026).
+- Founder and product/AI systems operator at RUMBO IA (2026–present).
 
-Company identity and founder identity remain separate. Legacy social handles are addresses, not alternate company names.
+## Education and languages
 
-## Claim boundary
+- Universidad Tecnológica Nacional (UTN), Information Systems Engineering: five years attended; 35 subjects passed; degree not completed.
+- Spanish: native.
+- English: intermediate / conversational.
 
-Public issues, contributions and reviews do not imply employment, affiliation, endorsement or maintainer status by OpenAI or any other upstream project unless explicitly stated by that project.
+## Public links
+
+- [RUMBO IA](https://rumbo.verso.fans)
+- [Technical portfolio](https://sebastian-ai-workflow-reliability.miniup.app)
+- [GitHub projects](https://github.com/fscfede-beep?tab=repositories)
+- [RUMBO IA on YouTube](https://www.youtube.com/@rumboagi)
+- [RUMBO IA on X](https://x.com/RumboIAx)
+
+## Claim boundaries
+
+- RUMBO IA is my independent venture; it is not an OpenAI company or an OpenAI endorsement.
+- Public contributions, issues or reviews in upstream repositories do not imply employment, affiliation, endorsement or maintainer status.
+- Local tests and controlled validations are not represented as production deployment, certification, customer acceptance or business results.
+- I do not claim a completed engineering degree, advanced English proficiency, regulated investment-management experience or unsupported revenue/KPIs.
 
 **Evidence over hype.**
