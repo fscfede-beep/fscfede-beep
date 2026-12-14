@@ -48,10 +48,11 @@ These are hands-on project areas. I distinguish implementation work, controlled 
 
 ## Professional background
 
-- Early-career enterprise/B2B telecommunications and commercial operations in Spain.
-- Entrepreneurship and business operations across Spain, Europe and Latin America.
-- Independent business advisory and operating engagements in Argentina.
-- Recent software, systems, CRM/messaging and workflow-automation projects.
+- Early-career enterprise/B2B telecommunications and commercial operations in Spain (approx. 2006/07–2009/10; exact contractual title not stated).
+- Previous software-development and process-automation experience at Infoses (approximately two years; exact dates, title and stack are not documented here).
+- Entrepreneurship and business operations across Spain, Europe and Latin America, including customer operations and cross-border technology activity.
+- Independent business advisory and operating engagements in Argentina (selected, documented activity from 2019 to 2025).
+- Recent software, systems, CRM/messaging and workflow-automation projects (approx. 2024–2026).
 - Founder and product/AI systems operator at RUMBO IA (2026–present).
 
 ## Education and languages
